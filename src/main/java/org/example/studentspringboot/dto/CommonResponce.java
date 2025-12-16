@@ -1,0 +1,15 @@
+package org.example.studentspringboot.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+@AllArgsConstructor
+public class CommonResponce {
+    boolean error;
+    String message;
+    Object data;
+
+}
